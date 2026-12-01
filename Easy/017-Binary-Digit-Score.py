@@ -38,7 +38,6 @@
 # The binary representation of a = 10 is "1010", so s1 = 2.
 # The binary representation of b = 12 is "1100", so s2 = 2.
 # Since s1 == s2, the score of a and b is s1 * s2 = 2 * 2 = 4.
-
 # Constraints:
 # 1 <= a, b <= 100
 # __________________________________________________
@@ -64,16 +63,6 @@ class Solution:
             b >>= 1
 
         return s1 * s2 if s1 >= s2 else s2 // s1
-
-
-
-
-
-
-
-
-
-
 
 
 # Method: 2-

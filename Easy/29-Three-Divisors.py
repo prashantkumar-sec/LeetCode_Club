@@ -32,7 +32,6 @@
 # Return count == 3 directly instead of using separate if-else statements.
 # Time Complexity: O(n).
 # Space Complexity: O(1).
-# Optimization idea: Divisors come in pairs (i and n // i). Therefore, checking only up to √n can reduce the time complexity to O(√n).
 # __________________________________________________
 
 
