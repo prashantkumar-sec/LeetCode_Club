@@ -38,7 +38,14 @@
 # INSIGHTS GAIN FROM THIS QUESTION: (ANY NOTES, IDEAS, NEW TRICKS / THIS WILL HELP IN QUICK REVISION)
 # __________________________________________________
 # 
-# __________________________________________________
+# 1. String Indexing: Use zero-based indexing to access characters in a string.
+# 2. Reverse Indexing: s[n-i-1] accesses a character from the opposite end.
+# 3. Symmetric Comparison: Compare characters at positions i and n-i-1.
+# 4. Early Return: Use return i to immediately stop when the first match is found.
+# 5. Smallest Index: Traversing from left to right guarantees the smallest matching index is returned.
+# 6. Odd-Length String: The middle character always matches itself.
+# 7. No Match: Return -1 if no matching characters are found.
+#  __________________________________________________
 
 
 class Solution:
